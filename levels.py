@@ -1,26 +1,11 @@
 import pyxel
 
-# Symboles utilisés dans les fichiers du dossier levels/ :
-#   #  mur
-#   -  sol
-#   .  cible
-#   @  joueur
-#   $  caisse
-#   *  caisse posée sur une cible
-#   +  joueur debout sur une cible
-#
-# Utilisation dans main.py :
-#   import levels
-#   levels.charger_niveau(1)
-#   puis lire levels.grille, levels.joueur et levels.caisses
-#   (ne pas faire "from levels import joueur", sinon le reset ne marche pas)
-
-NB_NIVEAUX = 3
+nb_niveaux = 3
 
 niveau_actuel = 1
-grille = []       # liste de lignes, chaque case vaut '#', '-' ou '.'
-joueur = [0, 0]   # position [x, y] du joueur
-caisses = []      # liste des positions [x, y] des caisses
+grille = []       
+joueur = [0, 0]   
+caisses = []      
 jeu_termine = False
 
 
@@ -87,7 +72,7 @@ def niveau_reussi():
 
 def niveau_suivant():
     global jeu_termine
-    if niveau_actuel < NB_NIVEAUX:
+    if niveau_actuel < nb_niveaux:
         charger_niveau(niveau_actuel + 1)
     else:
         jeu_termine = True
