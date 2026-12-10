@@ -4,8 +4,7 @@ nb_niveaux = 3
 
 
 def lire_niveau(numero):
-    chemin = os.path.join(os.path.dirname(__file__), 'levels',
-                          'niveau' + str(numero) + '.txt')
+    chemin = os.path.join(os.path.dirname(__file__), 'levels', 'niveau' + str(numero) + '.txt')
     fichier = open(chemin, 'r')
     lignes = fichier.readlines()
     fichier.close()
