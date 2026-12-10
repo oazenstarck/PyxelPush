@@ -1,4 +1,0 @@
-def my_print_hello():
-    print('Hello world')
-
-my_print_hello()
