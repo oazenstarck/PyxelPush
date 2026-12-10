@@ -30,12 +30,9 @@ def deplacer_joueur(etat, dx, dy):
 
 
 def verifier_victoire(etat):
-    """
-    Vérifie si toutes les cibles ont une caisse dessus.
-    Renvoie True si le niveau est gagné, sinon False.
-    """
-    for cible in etat["cibles"]:
-        if cible not in etat["caisses"]:
-            return False  # Il reste au moins une cible vide
 
-    return True  # Toutes les cibles sont couvertes !
+    for cible in etat["cibles"]:
+        if cible not in etat["caisses"]: 
+            return False 
+
+    return True

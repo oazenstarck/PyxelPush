@@ -1,10 +1,11 @@
 import pyxel
-NB_NIVEAUX = 3
+
+nb_niveaux = 3
 
 niveau_actuel = 1
-grille = []       # liste de lignes, chaque case vaut '#', '-' ou '.'
-joueur = [0, 0]   # position [x, y] du joueur
-caisses = []      # liste des positions [x, y] des caisses
+grille = []       
+joueur = [0, 0]   
+caisses = []      
 jeu_termine = False
 
 
@@ -71,7 +72,7 @@ def niveau_reussi():
 
 def niveau_suivant():
     global jeu_termine
-    if niveau_actuel < NB_NIVEAUX:
+    if niveau_actuel < nb_niveaux:
         charger_niveau(niveau_actuel + 1)
     else:
         jeu_termine = True
